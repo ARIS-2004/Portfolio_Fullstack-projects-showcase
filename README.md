@@ -146,7 +146,7 @@ I build high-performance web applications using Next.js and the MERN stack, with
 ✨ **30+ Projects Delivered**  
 🌍 **50+ Clients Worldwide**  
 🚀 **Founder @ Nexora Devs**  
-⚡ **11+ Years Experience**
+⚡ **3+ Years Experience**
 
 ---
 
